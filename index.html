@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Portfolio of Sai Sudhan S., Frontend Developer and BCA Student at SRM Ramapuram. Outer Space & Anti-Gravity themed design.">
+  <meta name="keywords" content="Sai Sudhan, Sai Sudhan S, Frontend Developer, BCA, SRM Ramapuram, Portfolio, Web Developer, HTML, CSS, JavaScript">
+  <meta name="author" content="Sai Sudhan S.">
+  <title>Sai Sudhan S. | Anti-Gravity Portfolio</title>
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+  <!-- Animated Starfield Background Canvas -->
+  <canvas id="space-canvas"></canvas>
+  <div class="ambient-gradient"></div>
+
+  <!-- Drifting Code Elements Container (Zero Gravity) -->
+  <div class="floating-code-container" id="code-drift-container">
+    <!-- Generated dynamically in script.js to ensure variation, but placing a few defaults in case JS loads slowly -->
+    <div class="floating-code" style="top: 15%; left: 10%; animation: float-slow 6s ease-in-out infinite alternate;">&lt;html&gt;</div>
+    <div class="floating-code" style="top: 40%; left: 85%; animation: float-slow 8s ease-in-out infinite alternate-reverse;">body { overflow: hidden; }</div>
+    <div class="floating-code" style="top: 75%; left: 15%; animation: float-slow 7s ease-in-out infinite alternate;">std::cout &lt;&lt; "Gravity Off";</div>
+    <div class="floating-code" style="top: 60%; left: 75%; animation: float-slow 9s ease-in-out infinite alternate-reverse;">&lt;?php echo "Float"; ?&gt;</div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header id="main-header">
+    <div class="container nav-container">
+      <a href="#" class="logo" id="nav-logo">SS<span>/</span></a>
+      
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#about" class="nav-link" id="link-about">About</a></li>
+          <li><a href="#skills" class="nav-link" id="link-skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" id="link-projects">Projects</a></li>
+          <li><a href="#contact" class="nav-link" id="link-contact">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-subtitle reveal">Hello World, I'm</span>
+        <h1 class="hero-title reveal gradient-text">SAI SUDHAN S.</h1>
+        <p class="hero-desc reveal">
+          A passionate <strong>Frontend Developer</strong> and BCA student at SRM Ramapuram, Chennai. Building interactive web experiences that defy traditional UI gravity.
+        </p>
+
+        <!-- Floating Interactive Skill Tags -->
+        <div class="hero-skills-cloud reveal">
+          <div class="skill-tag"><i class="fa-brands fa-html5" style="color: #e34c26;"></i> HTML</div>
+          <div class="skill-tag"><i class="fa-brands fa-css3-alt" style="color: #264de4;"></i> CSS</div>
+          <div class="skill-tag"><i class="fa-brands fa-js" style="color: #f7df1e;"></i> JavaScript</div>
+          <div class="skill-tag"><i class="fa-solid fa-code" style="color: #61dbfb;"></i> C & C++</div>
+          <div class="skill-tag"><i class="fa-brands fa-php" style="color: #777bb4;"></i> PHP</div>
+          <div class="skill-tag"><i class="fa-brands fa-linux" style="color: #ffffff;"></i> Linux</div>
+        </div>
+
+        <div class="btn-group reveal">
+          <a href="#projects" class="btn btn-primary" id="hero-btn-work">View My Orbit</a>
+          <a href="#contact" class="btn btn-secondary" id="hero-btn-contact">Establish Contact</a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Animated Orbit Ring Background Decoration -->
+    <div class="orbit-decor">
+      <div class="orbit-decor-inner"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">About Me</h2>
+      
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I am currently pursuing my <strong>BCA (Bachelor of Computer Applications)</strong> degree at <strong>SRM Institute of Science and Technology, Ramapuram campus</strong>. My academic foundation in computer applications paired with my self-driven obsession with frontend engineering keeps my code clean, scalable, and dynamic.
+          </p>
+          <p>
+            I focus on translating complex design layouts into seamless, pixel-perfect, and animated interfaces. I see code not just as instructions, but as physical elements with potential energy, wait-free performance, and user-centric kinetics.
+          </p>
+          <div class="highlight-box">
+            <h4>Education Focus</h4>
+            <p>SRM Ramapuram — Specialized coursework in Algorithms, Software Design, Database Systems, and Object-Oriented Programming (C++).</p>
+          </div>
+        </div>
+
+        <div class="about-card-container reveal">
+          <!-- Anti-Gravity Mindset Card -->
+          <div class="mindset-card" id="mindset-card-element">
+            <div class="mindset-icon">🛸</div>
+            <h3>Anti-Gravity Mindset</h3>
+            <p>
+              I believe in looking beyond standard boundaries. Just like objects in outer space drift with freedom, web interfaces should break free from rigid grid structures through micro-interactions, responsive flows, and custom physics.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">Cosmic Skillset</h2>
+      
+      <div class="skills-grid">
+        <!-- Skill 1: HTML -->
+        <div class="skill-card reveal" id="skill-html">
+          <i class="fa-brands fa-html5 skill-icon" style="color: #e34c26;"></i>
+          <h3>HTML5</h3>
+          <p>Structuring semantic, clean, and highly accessible layouts for modern web standardizations.</p>
+          <div class="skill-progress-container">
+            <div class="skill-progress" data-progress="95%"></div>
+          </div>
+        </div>
+
+        <!-- Skill 2: CSS -->
+        <div class="skill-card reveal" id="skill-css">
+          <i class="fa-brands fa-css3-alt skill-icon" style="color: #264de4;"></i>
+          <h3>CSS3 & Layouts</h3>
+          <p>Crafting gorgeous user designs with flexbox, grids, variables, and high-performance custom keyframes.</p>
+          <div class="skill-progress-container">
+            <div class="skill-progress" data-progress="90%"></div>
+          </div>
+        </div>
+
+        <!-- Skill 3: JavaScript -->
+        <div class="skill-card reveal" id="skill-js">
+          <i class="fa-brands fa-js skill-icon" style="color: #f7df1e;"></i>
+          <h3>JavaScript (ES6+)</h3>
+          <p>Building rich client-side interactivity, DOM manipulations, particle systems, and handling asynchronous APIs.</p>
+          <div class="skill-progress-container">
+            <div class="skill-progress" data-progress="85%"></div>
+          </div>
+        </div>
+
+        <!-- Skill 4: C / C++ -->
+        <div class="skill-card reveal" id="skill-cpp">
+          <i class="fa-solid fa-code skill-icon" style="color: #004482;"></i>
+          <h3>C & C++</h3>
+          <p>Deep foundational logic, memory allocation structures, and computational algorithm optimization.</p>
+          <div class="skill-progress-container">
+            <div class="skill-progress" data-progress="80%"></div>
+          </div>
+        </div>
+
+        <!-- Skill 5: PHP -->
+        <div class="skill-card reveal" id="skill-php">
+          <i class="fa-brands fa-php skill-icon" style="color: #777bb4;"></i>
+          <h3>PHP</h3>
+          <p>Developing server-side dynamic script handling, custom routing, and database relational integrations.</p>
+          <div class="skill-progress-container">
+            <div class="skill-progress" data-progress="75%"></div>
+          </div>
+        </div>
+
+        <!-- Skill 6: Linux -->
+        <div class="skill-card reveal" id="skill-linux">
+          <i class="fa-brands fa-linux skill-icon" style="color: #ffffff;"></i>
+          <h3>Linux Commands</h3>
+          <p>Navigating shell commands, automation processes, workspace setup, and secure file system administration.</p>
+          <div class="skill-progress-container">
+            <div class="skill-progress" data-progress="80%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">Launchpad: Projects</h2>
+      
+      <div class="projects-grid">
+        <!-- Project 1: Anti-Gravity Calculator -->
+        <div class="project-card reveal" id="project-calculator">
+          <div class="project-visual">
+            <div class="project-space-scene calculator-scene">
+              <div class="calc-body">
+                <div class="calc-screen"></div>
+                <div class="calc-grid">
+                  <div class="calc-btn"></div>
+                  <div class="calc-btn"></div>
+                  <div class="calc-btn"></div>
+                  <div class="calc-btn"></div>
+                  <div class="calc-btn"></div>
+                  <div class="calc-btn"></div>
+                  <div class="calc-btn"></div>
+                  <div class="calc-btn"></div>
+                  <div class="calc-btn"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="project-info">
+            <div class="project-badges">
+              <span class="badge badge-cyan">HTML</span>
+              <span class="badge badge-purple">CSS Grid</span>
+              <span class="badge">Vanilla JS</span>
+            </div>
+            <h3>Anti-Gravity Calculator</h3>
+            <p>
+              An interactive calculator web app with gravity physics simulation. Numbers bounce and float when results exceed limits, defying traditional layout grids with delightful floating animations.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link" id="link-calc-demo">Live Orbit <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="#" class="project-link" id="link-calc-code"><i class="fa-brands fa-github"></i> Repository</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Anti-Gravity Image Gallery -->
+        <div class="project-card reveal" id="project-gallery">
+          <div class="project-visual">
+            <div class="project-space-scene gallery-scene">
+              <div class="gal-frame">
+                <div class="gal-pic">
+                  <div class="gal-star gal-star-1"></div>
+                  <div class="gal-star gal-star-2"></div>
+                  <div class="gal-star gal-star-3"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="project-info">
+            <div class="project-badges">
+              <span class="badge badge-cyan">HTML5 Canvas</span>
+              <span class="badge badge-purple">CSS transitions</span>
+              <span class="badge">Vanilla JS</span>
+            </div>
+            <h3>Anti-Gravity Image Gallery</h3>
+            <p>
+              A breathtaking fluid media portfolio where image thumbnails float like stellar dust. User cursor gestures create custom orbital gravitational pull, bringing thumbnails closer on hover and scattering them on click.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link" id="link-gal-demo">Live Orbit <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="#" class="project-link" id="link-gal-code"><i class="fa-brands fa-github"></i> Repository</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Establish Orbit Connection</h2>
+      
+      <div class="contact-grid">
+        <!-- Info Cards -->
+        <div class="contact-info-panel reveal">
+          <p>
+            Got an interesting project, internship, or just want to chat about space physics and frontend development? My communication channel is wide open. Ping me through the forms or social coordinates!
+          </p>
+          
+          <!-- Method 1: Email -->
+          <div class="contact-method" id="contact-method-email">
+            <div class="contact-icon">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div class="contact-details">
+              <h4>Direct Frequencies</h4>
+              <a href="mailto:saisudhan800@gmail.com" id="contact-email-link">saisudhan800@gmail.com</a>
+            </div>
+          </div>
+
+          <!-- Method 2: LinkedIn -->
+          <div class="contact-method" id="contact-method-linkedin">
+            <div class="contact-icon">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+            <div class="contact-details">
+              <h4>Stellar Professional Hub</h4>
+              <a href="https://linkedin.com/in/sai-sudhan-s-37153b27b/" target="_blank" rel="noopener noreferrer" id="contact-linkedin-link">SAI SUDHAN</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="reveal">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <input type="text" id="form-name" class="form-input" placeholder=" " required autocomplete="off">
+              <label for="form-name" class="form-label">Full Name</label>
+            </div>
+            
+            <div class="form-group">
+              <input type="email" id="form-email" class="form-input" placeholder=" " required autocomplete="off">
+              <label for="form-email" class="form-label">Email Address</label>
+            </div>
+
+            <div class="form-group">
+              <textarea id="form-message" class="form-input form-textarea" placeholder=" " required></textarea>
+              <label for="form-message" class="form-label">Message Payload</label>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" id="form-submit-btn">Send Signal</button>
+            <div class="submit-feedback" id="form-feedback">Transmission successful! Mission control has received your signal.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer id="main-footer">
+    <div class="container footer-content">
+      <div class="footer-logo">SS<span>/</span></div>
+      
+      <ul class="footer-nav">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      
+      <p class="copyright">&copy; 2026 Sai Sudhan S. Built in Zero Gravity.</p>
+    </div>
+  </footer>
+
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
